@@ -20,7 +20,7 @@ Este atividade é uma aplicação **Java Web** simples que implementa um CRUD (C
 ---
 
 ## 📂 Estrutura do Projeto
-crud-usuario/
+```crud-usuario/
 │── src/main/java/
 │ ├── app/Aplicacao.java # Classe principal (rotas do Spark)
 │ ├── dao/DAO.java # Classe base para conexão
