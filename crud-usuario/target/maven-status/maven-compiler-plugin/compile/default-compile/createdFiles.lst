@@ -1,0 +1,6 @@
+app/Aplicacao.class
+dao/DAO.class
+model/Usuario.class
+dao/TesteConexao.class
+service/UsuarioService.class
+dao/UsuarioDAO.class
